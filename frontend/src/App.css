@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+}
+
+.preview {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #43a047;
+}
+
+.result {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.result h2 {
+  text-align: center;
+}
+
+ul {
+  padding-left: 18px;
+}
+
+li {
+  margin-bottom: 4px;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 18px;
+  }
+
+  .preview {
+    height: 200px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+/* TABLET */
+@media (min-width: 481px) and (max-width: 900px) {
+  .card {
+    max-width: 500px;
+  }
+}
+
+/* LARGE SCREEN */
+@media (min-width: 1200px) {
+  .card {
+    max-width: 480px;
+  }
+}
